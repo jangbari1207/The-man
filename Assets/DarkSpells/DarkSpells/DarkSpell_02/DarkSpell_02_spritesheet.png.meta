@@ -1,0 +1,391 @@
+fileFormatVersion: 2
+guid: 3176d2c574c955247a8f4304ff1d6175
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6960748211432326508
+    second: DarkSpell_02_spritesheet_0
+  - first:
+      213: 5196966465452560845
+    second: DarkSpell_02_spritesheet_1
+  - first:
+      213: 2588237459014945809
+    second: DarkSpell_02_spritesheet_2
+  - first:
+      213: -4403140208209159853
+    second: DarkSpell_02_spritesheet_3
+  - first:
+      213: 2006232027996217727
+    second: DarkSpell_02_spritesheet_4
+  - first:
+      213: 3393794692398377097
+    second: DarkSpell_02_spritesheet_5
+  - first:
+      213: 8654382895175026715
+    second: DarkSpell_02_spritesheet_6
+  - first:
+      213: 2114239364423630567
+    second: DarkSpell_02_spritesheet_7
+  - first:
+      213: 797320035775200804
+    second: DarkSpell_02_spritesheet_8
+  - first:
+      213: 8111489012469211726
+    second: DarkSpell_02_spritesheet_9
+  - first:
+      213: 5480378616151326847
+    second: DarkSpell_02_spritesheet_10
+  - first:
+      213: 6018732615333425255
+    second: DarkSpell_02_spritesheet_11
+  - first:
+      213: 7726721422308952189
+    second: DarkSpell_02_spritesheet_12
+  - first:
+      213: 7397052640056698047
+    second: DarkSpell_02_spritesheet_13
+  - first:
+      213: -6508221043139497791
+    second: DarkSpell_02_spritesheet_14
+  - first:
+      213: 3094703082213482270
+    second: DarkSpell_02_spritesheet_15
+  - first:
+      213: 1862218119546910717
+    second: DarkSpell_02_spritesheet_16
+  - first:
+      213: 5511213253915415583
+    second: DarkSpell_02_spritesheet_17
+  - first:
+      213: -8589036777426140952
+    second: DarkSpell_02_spritesheet_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DarkSpell_02_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 8
+        width: 195
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c650c516e9b899060800000000000000
+      internalID: 6960748211432326508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkSpell_02_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 4
+        width: 192
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1dae237755f1840800000000000000
+      internalID: 5196966465452560845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkSpell_02_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 8
+        width: 222
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c02f281444be320800000000000000
+      internalID: 2588237459014945809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkSpell_02_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 5
+        width: 205
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35914793f47e4e2c0800000000000000
+      internalID: -4403140208209159853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkSpell_02_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 6
+        width: 212
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71e9b5666197db10800000000000000
+      internalID: 2006232027996217727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkSpell_02_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 2
+        width: 192
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988e209aa4e291f20800000000000000
+      internalID: 3393794692398377097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkSpell_02_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 2
+        width: 210
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18cf19e36b8a1870800000000000000
+      internalID: 8654382895175026715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkSpell_02_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 2
+        width: 151
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee3e9e0089475d10800000000000000
+      internalID: 2114239364423630567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkSpell_02_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 56
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ebea02956a01b00800000000000000
+      internalID: 797320035775200804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 995408c2c5b8d7c47871e1a2378c4531
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DarkSpell_02_spritesheet_0: 6960748211432326508
+      DarkSpell_02_spritesheet_1: 5196966465452560845
+      DarkSpell_02_spritesheet_10: 5480378616151326847
+      DarkSpell_02_spritesheet_11: 6018732615333425255
+      DarkSpell_02_spritesheet_12: 7726721422308952189
+      DarkSpell_02_spritesheet_13: 7397052640056698047
+      DarkSpell_02_spritesheet_14: -6508221043139497791
+      DarkSpell_02_spritesheet_15: 3094703082213482270
+      DarkSpell_02_spritesheet_16: 1862218119546910717
+      DarkSpell_02_spritesheet_17: 5511213253915415583
+      DarkSpell_02_spritesheet_18: -8589036777426140952
+      DarkSpell_02_spritesheet_2: 2588237459014945809
+      DarkSpell_02_spritesheet_3: -4403140208209159853
+      DarkSpell_02_spritesheet_4: 2006232027996217727
+      DarkSpell_02_spritesheet_5: 3393794692398377097
+      DarkSpell_02_spritesheet_6: 8654382895175026715
+      DarkSpell_02_spritesheet_7: 2114239364423630567
+      DarkSpell_02_spritesheet_8: 797320035775200804
+      DarkSpell_02_spritesheet_9: 8111489012469211726
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
